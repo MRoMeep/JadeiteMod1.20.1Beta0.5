@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "count=1": { "model": "jadeite_mod:block/jade_item_block_1" },
+    "count=2": { "model": "jadeite_mod:block/jade_item_block_2" },
+    "count=3": { "model": "jadeite_mod:block/jade_item_block_3" },
+    "count=4": { "model": "jadeite_mod:block/jade_item_block_4" }
+  }
+}

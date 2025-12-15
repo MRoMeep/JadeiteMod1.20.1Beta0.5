@@ -1,0 +1,17 @@
+{
+  "parent": "jadeite_mod:jade_dust",
+  "display": {
+    "icon": { "item": "jadeite_mod:jadeite_bone_meal" },
+    "title": {
+      "translate": "advancement.jadeite_mod.jadeite_farmland_moist.title"
+    },
+    "description": {
+      "translate": "advancement.jadeite_mod.jadeite_farmland_moist.description"
+    }
+  },
+  "criteria": {
+    "upgrade_farmland": {
+      "trigger": "jadeite_mod:upgrade_farmland"
+    }
+  }
+}

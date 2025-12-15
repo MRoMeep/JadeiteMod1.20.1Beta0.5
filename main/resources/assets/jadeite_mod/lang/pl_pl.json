@@ -1,0 +1,49 @@
+{
+  "item.jadeite_mod.jade": "Jadeit",
+  "item.jadeite_mod.dirty_jade": "Brudny jadeit",
+  "item.jadeite_mod.jade_pearl": "Perła jadeitowa",
+  "item.jadeite_mod.jade_pieces": "Jadeitowe kawałki",
+  "item.jadeite_mod.jade_dust": "Jadeitowy proszek",
+  "item.jadeite_mod.murmurmint": "Niewimiętka",
+  "item.jadeite_mod.orchid": "Orchidea",
+  "item.jadeite_mod.elder_guardian_eye": "Oko prastrażnika",
+  "item.jadeite_mod.relic_of_murmurs": "Relikwia szeptów",
+  "item.jadeite_mod.relic_of_murmurs.tooltip": "Ujawnia pobliskie stworzenia na krótki czas",
+  "item.jadeite_mod.jadeite_bone_meal": "Jadeitowa mączka kostna",
+
+
+  "sounds.jadeite_mod.jade_block_place": "Umieszczenie bloku jadeitu",
+  "sounds.jadeite_mod.jade_block_break": "Zniszczenie bloku jadeitu",
+  "sounds.jadeite_mod.jade_block_hit": "Uderzenie w blok jadeitu",
+  "sounds.jadeite_mod.jade_block_fall": "Upadek bloku jadeitu",
+  "sounds.jadeite_mod.jade_block_step": "Krok na bloku jadeitu",
+
+
+  "enchantment.jadeite_mod.echo_sense": "Widzenie echem",
+  "enchantment.jadeite_mod.echo_sense.desc": "Ujawnia pobliskie istoty na dłużej, ale oślepia właściciela",
+  "enchantment.jadeite_mod.real_guardian": "Prawdziwy Strażnik",
+  "enchantment.jadeite_mod.real_guardian.desc": "Chroni właściciela, pochłaniając wszystkie obrażenia",
+
+
+  "block.jadeite_mod.jade_block": "Blok jadeitu",
+  "block.jadeite_mod.jade_schist": "Jadeitowy łupek",
+  "block.jadeite_mod.jadeite_farmland": "Jadeitowe pole uprawne",
+  "block.jadeite_mod.jade_item_block": "Położony jadeit",
+  "block.jadeite_mod.orchid_block": "Blok Orchidei",
+
+
+  "advancement.jadeite_mod.jade.title": "Jadeitowa epocha",
+  "advancement.jadeite_mod.jade.description": "Umyj brudny jadeit",
+
+  "advancement.jadeite_mod.relic_of_murmurs.title": "To się na mnie gapi?",
+  "advancement.jadeite_mod.relic_of_murmurs.description": "Stwórz relikwię szeptów",
+
+  "advancement.jadeite_mod.jade_dust.title": "Niby przydatne",
+  "advancement.jadeite_mod.jade_dust.description": "Stwórz jadeitowy proszek",
+
+  "advancement.jadeite_mod.jadeite_farmland_moist.title": "Chemia czy magia?",
+  "advancement.jadeite_mod.jadeite_farmland_moist.description": "Ulepsz pole uprawne",
+
+
+  "creativetab.jadeitemod_tab": "Jadeitowy Mod"
+}

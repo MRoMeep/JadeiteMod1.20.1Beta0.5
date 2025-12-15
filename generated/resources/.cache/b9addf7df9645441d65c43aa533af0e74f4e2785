@@ -1,0 +1,5 @@
+// 1.20.1	2025-07-04T12:20:52.621614	Global Loot Modifiers : jadeite_mod
+57add19d1590edaff711c96cd4c00d9ab15a4829 data/forge/loot_modifiers/global_loot_modifiers.json
+1f6eb9065117685bf7a3c5f32c4a0e2c68aa2257 data/jadeite_mod/loot_modifiers/dirty_jade_from_common.json
+b965e07fb1a422275c7b08287ead44ea6faef64a data/jadeite_mod/loot_modifiers/dirty_jade_from_rare.json
+a9d32fa4d8c5f8be2e4700119a503020cdf86ebb data/jadeite_mod/loot_modifiers/elder_guardian_eye_drop.json

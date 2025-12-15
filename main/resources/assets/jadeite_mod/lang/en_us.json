@@ -1,0 +1,49 @@
+{
+  "item.jadeite_mod.jade": "Jade",
+  "item.jadeite_mod.dirty_jade": "Dirty Jade",
+  "item.jadeite_mod.jade_pearl": "Jade Pearl",
+  "item.jadeite_mod.jade_pieces": "Jade Pieces",
+  "item.jadeite_mod.jade_dust": "Jade Dust",
+  "item.jadeite_mod.murmurmint": "Murmurmint",
+  "item.jadeite_mod.orchid": "Orchid",
+  "item.jadeite_mod.elder_guardian_eye": "Elder Guardian Eye",
+  "item.jadeite_mod.relic_of_murmurs": "Relic Of Murmurs",
+  "item.jadeite_mod.relic_of_murmurs.tooltip": "Reveals nearby creatures for a short amount of time",
+  "item.jadeite_mod.jadeite_bone_meal": "Jadeite Bone Meal",
+
+
+  "sounds.jadeite_mod.jade_block_place": "Jade Block Place",
+  "sounds.jadeite_mod.jade_block_break": "Jade Block Break",
+  "sounds.jadeite_mod.jade_block_hit": "Jade Block Hit",
+  "sounds.jadeite_mod.jade_block_fall": "Jade Block Fall",
+  "sounds.jadeite_mod.jade_block_step": "Jade Block Step",
+
+
+  "enchantment.jadeite_mod.echo_sense": "Echo Sense",
+  "enchantment.jadeite_mod.echo_sense.desc": "Reveals nearby entities for longer, but blinds the owner",
+  "enchantment.jadeite_mod.real_guardian": "Real Guardian",
+  "enchantment.jadeite_mod.real_guardian.desc": "Protects the owner by absorbing all damages",
+
+
+  "block.jadeite_mod.jade_block": "Block of Jade",
+  "block.jadeite_mod.jade_schist": "Jade Schist",
+  "block.jadeite_mod.jadeite_farmland": "Jadeite Farmland",
+  "block.jadeite_mod.jade_item_block": "Jade Item Block",
+  "block.jadeite_mod.orchid_block": "Orchid Block",
+
+
+  "advancement.jadeite_mod.jade.title": "Jadeite Era",
+  "advancement.jadeite_mod.jade.description": "Wash a jade",
+
+  "advancement.jadeite_mod.relic_of_murmurs.title": "Is it looking at me?",
+  "advancement.jadeite_mod.relic_of_murmurs.description": "Craft a relic of murmurs",
+
+  "advancement.jadeite_mod.jade_dust.title": "Seems useful",
+  "advancement.jadeite_mod.jade_dust.description": "Craft a jade dust",
+
+  "advancement.jadeite_mod.jadeite_farmland_moist.title": "Chemistry or magic?",
+  "advancement.jadeite_mod.jadeite_farmland_moist.description": "Upgrade your farmland",
+
+
+  "creativetab.jadeitemod_tab": "Jadeite Mod"
+}

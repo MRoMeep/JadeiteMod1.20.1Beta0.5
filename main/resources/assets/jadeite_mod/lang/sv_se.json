@@ -1,0 +1,49 @@
+{
+  "item.jadeite_mod.jade": "Jade",
+  "item.jadeite_mod.dirty_jade": "Smutsig jade",
+  "item.jadeite_mod.jade_pearl": "Jadepärla",
+  "item.jadeite_mod.jade_pieces": "Jadebitar",
+  "item.jadeite_mod.jade_dust": "Jadedamm",
+  "item.jadeite_mod.murmurmint": "Viskmynta",
+  "item.jadeite_mod.orchid": "Orkidé",
+  "item.jadeite_mod.elder_guardian_eye": "Urväktarens öga",
+  "item.jadeite_mod.relic_of_murmurs": "Relik av viskningar",
+  "item.jadeite_mod.relic_of_murmurs.tooltip": "Avslöjar närliggande varelser under en kort tid",
+  "item.jadeite_mod.jadeite_bone_meal": "Jadeitbenmjöl",
+
+
+  "sounds.jadeite_mod.jade_block_place": "Placera jadeblock",
+  "sounds.jadeite_mod.jade_block_break": "Bryt jadeblock",
+  "sounds.jadeite_mod.jade_block_hit": "Träffa jadeblock",
+  "sounds.jadeite_mod.jade_block_fall": "Jadeblock faller",
+  "sounds.jadeite_mod.jade_block_step": "Steg på jadeblock",
+
+
+  "enchantment.jadeite_mod.echo_sense": "Ekosinne",
+  "enchantment.jadeite_mod.echo_sense.desc": "Avslöjar närliggande entiteter längre, men förblindar användaren",
+  "enchantment.jadeite_mod.real_guardian": "Sann väktare",
+  "enchantment.jadeite_mod.real_guardian.desc": "Skyddar användaren genom att absorbera all skada",
+
+
+  "block.jadeite_mod.jade_block": "Jadeblock",
+  "block.jadeite_mod.jade_schist": "Jadeskiffer",
+  "block.jadeite_mod.jadeite_farmland": "Jadeitåkerjord",
+  "block.jadeite_mod.jade_item_block": "Placerad jade",
+  "block.jadeite_mod.orchid_block": "Orkidéblock",
+
+
+  "advancement.jadeite_mod.jade.title": "Jadeiteran",
+  "advancement.jadeite_mod.jade.description": "Tvätta en jade",
+
+  "advancement.jadeite_mod.relic_of_murmurs.title": "Tittar den på mig?",
+  "advancement.jadeite_mod.relic_of_murmurs.description": "Skapa en relik av viskningar",
+
+  "advancement.jadeite_mod.jade_dust.title": "Verkar användbart",
+  "advancement.jadeite_mod.jade_dust.description": "Skapa jadedamm",
+
+  "advancement.jadeite_mod.jadeite_farmland_moist.title": "Kemi eller magi?",
+  "advancement.jadeite_mod.jadeite_farmland_moist.description": "Uppgradera din åkerjord",
+
+
+  "creativetab.jadeitemod_tab": "Jadeit Mod"
+}

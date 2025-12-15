@@ -1,0 +1,49 @@
+{
+  "item.jadeite_mod.jade": "Jade",
+  "item.jadeite_mod.dirty_jade": "Schmutziger Jade",
+  "item.jadeite_mod.jade_pearl": "Jadeperle",
+  "item.jadeite_mod.jade_pieces": "Jadestücke",
+  "item.jadeite_mod.jade_dust": "Jadestaub",
+  "item.jadeite_mod.murmurmint": "Flüsterminze",
+  "item.jadeite_mod.orchid": "Orchidee",
+  "item.jadeite_mod.elder_guardian_eye": "Auge des Grobwächters",
+  "item.jadeite_mod.relic_of_murmurs": "Relikt des Flüsterns",
+  "item.jadeite_mod.relic_of_murmurs.tooltip": "Enthüllt nahe Kreaturen für kurze Zeit",
+  "item.jadeite_mod.jadeite_bone_meal": "Jadeit-Knochenmehl",
+
+
+  "sounds.jadeite_mod.jade_block_place": "Jadeblock platzieren",
+  "sounds.jadeite_mod.jade_block_break": "Jadeblock zerstören",
+  "sounds.jadeite_mod.jade_block_hit": "Jadeblock treffen",
+  "sounds.jadeite_mod.jade_block_fall": "Jadeblock fällt",
+  "sounds.jadeite_mod.jade_block_step": "Schritt auf Jadeblock",
+
+
+  "enchantment.jadeite_mod.echo_sense": "Echowahrnehmung",
+  "enchantment.jadeite_mod.echo_sense.desc": "Enthüllt nahe Entitäten länger, blendet jedoch den Besitzer",
+  "enchantment.jadeite_mod.real_guardian": "Wahrer Wächter",
+  "enchantment.jadeite_mod.real_guardian.desc": "Schützt den Besitzer, indem es allen Schaden absorbiert",
+
+
+  "block.jadeite_mod.jade_block": "Jadeblock",
+  "block.jadeite_mod.jade_schist": "Jadeschiefer",
+  "block.jadeite_mod.jadeite_farmland": "Jadeit-Ackerboden",
+  "block.jadeite_mod.jade_item_block": "Platzierter Jade",
+  "block.jadeite_mod.orchid_block": "Orchideenblock",
+
+
+  "advancement.jadeite_mod.jade.title": "Jadeit-Ära",
+  "advancement.jadeite_mod.jade.description": "Wasche einen Jadeit",
+
+  "advancement.jadeite_mod.relic_of_murmurs.title": "Schaut es mich an?",
+  "advancement.jadeite_mod.relic_of_murmurs.description": "Stelle ein Relikt des Flüsterns her",
+
+  "advancement.jadeite_mod.jade_dust.title": "Scheint nützlich",
+  "advancement.jadeite_mod.jade_dust.description": "Stelle Jadestaub her",
+
+  "advancement.jadeite_mod.jadeite_farmland_moist.title": "Chemie oder Magie?",
+  "advancement.jadeite_mod.jadeite_farmland_moist.description": "Verbessere deinen Ackerboden",
+
+
+  "creativetab.jadeitemod_tab": "Jadeit Mod"
+}

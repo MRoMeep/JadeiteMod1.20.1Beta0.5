@@ -1,0 +1,4 @@
+// 1.20.1	2025-07-05T16:19:29.9064787	Registries
+5a5fa1fec7c29070ca5bf9ed089940c4bb1170af data/jadeite_mod/forge/biome_modifier/add_jade_schist.json
+ba49ff08e47cf15e7430548c543814538d292095 data/jadeite_mod/worldgen/configured_feature/jade_schist.json
+f4ed92145dc9b5ad61db66425fd29e578e0d548b data/jadeite_mod/worldgen/placed_feature/jade_schist_placed.json

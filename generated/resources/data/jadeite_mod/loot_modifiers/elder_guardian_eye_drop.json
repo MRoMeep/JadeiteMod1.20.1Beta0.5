@@ -1,0 +1,14 @@
+{
+  "type": "jadeite_mod:add_item",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:entities/elder_guardian"
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.33
+    }
+  ],
+  "item": "jadeite_mod:elder_guardian_eye"
+}

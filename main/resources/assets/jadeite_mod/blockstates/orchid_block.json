@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "facing=north,age=0": { "model": "jadeite_mod:block/orchid_age0" },
+    "facing=east,age=0":  { "model": "jadeite_mod:block/orchid_age0", "y": 90 },
+    "facing=south,age=0": { "model": "jadeite_mod:block/orchid_age0", "y": 180 },
+    "facing=west,age=0":  { "model": "jadeite_mod:block/orchid_age0", "y": 270 },
+
+    "facing=north,age=1": { "model": "jadeite_mod:block/orchid_age1" },
+    "facing=east,age=1":  { "model": "jadeite_mod:block/orchid_age1", "y": 90 },
+    "facing=south,age=1": { "model": "jadeite_mod:block/orchid_age1", "y": 180 },
+    "facing=west,age=1":  { "model": "jadeite_mod:block/orchid_age1", "y": 270 },
+
+    "facing=north,age=2": { "model": "jadeite_mod:block/orchid_age2" },
+    "facing=east,age=2":  { "model": "jadeite_mod:block/orchid_age2", "y": 90 },
+    "facing=south,age=2": { "model": "jadeite_mod:block/orchid_age2", "y": 180 },
+    "facing=west,age=2":  { "model": "jadeite_mod:block/orchid_age2", "y": 270 }
+  }
+}

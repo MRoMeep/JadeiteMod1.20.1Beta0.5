@@ -1,0 +1,22 @@
+{
+  "parent": "jadeite_mod:jade",
+  "display": {
+    "icon": {"item": "jadeite_mod:jade_dust"},
+    "title": {
+      "translate": "advancement.jadeite_mod.jade_dust.title"
+    },
+    "description": {
+      "translate": "advancement.jadeite_mod.jade_dust.description"
+    }
+  },
+  "criteria": {
+    "has_jade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {"items": ["jadeite_mod:jade_dust"]}
+        ]
+      }
+    }
+  }
+}

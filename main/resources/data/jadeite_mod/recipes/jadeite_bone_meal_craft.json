@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bone_meal"
+    },
+    {
+      "item": "jadeite_mod:jade_dust"
+    }
+  ],
+  "result": {
+    "item": "jadeite_mod:jadeite_bone_meal",
+    "count": 2
+  }
+}

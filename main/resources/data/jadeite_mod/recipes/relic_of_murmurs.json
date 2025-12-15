@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " PE",
+    " SP",
+    "#  "
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "E": {
+      "item": "jadeite_mod:elder_guardian_eye"
+    },
+    "P": {
+      "item": "jadeite_mod:jade_pieces"
+    },
+    "#": {
+      "item": "jadeite_mod:jade_pearl"
+    }
+  },
+  "result": {
+    "item": "jadeite_mod:relic_of_murmurs",
+    "count": 1
+  }
+}

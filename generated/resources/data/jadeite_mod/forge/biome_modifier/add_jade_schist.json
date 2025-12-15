@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "jadeite_mod:jade_schist_placed",
+  "step": "underground_ores"
+}

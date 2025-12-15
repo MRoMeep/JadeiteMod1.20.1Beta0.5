@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "jadeite_mod:jade_block"
+    }
+  ],
+  "result": {
+    "item": "jadeite_mod:jade_pearl",
+    "count": 9
+  }
+}

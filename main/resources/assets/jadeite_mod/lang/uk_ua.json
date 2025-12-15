@@ -1,0 +1,49 @@
+{
+  "item.jadeite_mod.jade": "Нефрит",
+  "item.jadeite_mod.dirty_jade": "Брудний нефрит",
+  "item.jadeite_mod.jade_pearl": "Нефритова перлина",
+  "item.jadeite_mod.jade_pieces": "Шматочки нефриту",
+  "item.jadeite_mod.jade_dust": "Нефритовий пил",
+  "item.jadeite_mod.murmurmint": "Шептом'ята",
+  "item.jadeite_mod.orchid": "Орхідея",
+  "item.jadeite_mod.elder_guardian_eye": "Око прастража",
+  "item.jadeite_mod.relic_of_murmurs": "Реліквія шепотів",
+  "item.jadeite_mod.relic_of_murmurs.tooltip": "Виявляє поблизу істоти на короткий час",
+  "item.jadeite_mod.jadeite_bone_meal": "Нефритове кісткове борошно",
+
+
+  "sounds.jadeite_mod.jade_block_place": "Розміщення блоку нефриту",
+  "sounds.jadeite_mod.jade_block_break": "Знищення блоку нефриту",
+  "sounds.jadeite_mod.jade_block_hit": "Удар по блоку нефриту",
+  "sounds.jadeite_mod.jade_block_fall": "Падіння блоку нефриту",
+  "sounds.jadeite_mod.jade_block_step": "Крок по блоку нефриту",
+
+
+  "enchantment.jadeite_mod.echo_sense": "Ехо-відчуття",
+  "enchantment.jadeite_mod.echo_sense.desc": "Виявляє поблизу сутності довше, але засліплює власника",
+  "enchantment.jadeite_mod.real_guardian": "Справжній Страж",
+  "enchantment.jadeite_mod.real_guardian.desc": "Захищає власника, поглинаючи всю шкоду",
+
+
+  "block.jadeite_mod.jade_block": "Блок нефриту",
+  "block.jadeite_mod.jade_schist": "Нефритовий сланець",
+  "block.jadeite_mod.jadeite_farmland": "Нефритова рілля",
+  "block.jadeite_mod.jade_item_block": "Покладений нефрит",
+  "block.jadeite_mod.orchid_block": "Блок орхідеї",
+
+
+  "advancement.jadeite_mod.jade.title": "Епоха нефриту",
+  "advancement.jadeite_mod.jade.description": "Помий нефрит",
+
+  "advancement.jadeite_mod.relic_of_murmurs.title": "Воно дивиться на мене?",
+  "advancement.jadeite_mod.relic_of_murmurs.description": "Створи реліквію шепотів",
+
+  "advancement.jadeite_mod.jade_dust.title": "Ніби корисно",
+  "advancement.jadeite_mod.jade_dust.description": "Створи нефритовий пил",
+
+  "advancement.jadeite_mod.jadeite_farmland_moist.title": "Хімія чи магія?",
+  "advancement.jadeite_mod.jadeite_farmland_moist.description": "Покращ свою ріллю",
+
+
+  "creativetab.jadeitemod_tab": "Нефритовий Мод"
+}
