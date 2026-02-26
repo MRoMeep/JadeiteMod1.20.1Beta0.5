@@ -1,0 +1,51 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "jadeite_mod:block/stand",
+    "wool": "minecraft:block/light_gray_wool",
+    "particle": "jadeite_mod:block/stand"
+  },
+  "elements": [
+    {
+      "name": "Podstawa",
+      "from": [1, 0, 1],
+      "to": [15, 2, 15],
+      "faces": {
+        "north": {"uv": [9.5, 1.5, 13, 2], "texture": "#0"},
+        "east": {"uv": [9.5, 1, 13, 1.5], "texture": "#0"},
+        "south": {"uv": [9.5, 0, 13, 0.5], "texture": "#0"},
+        "west": {"uv": [9.5, 0.5, 13, 1], "texture": "#0"},
+        "up": {"uv": [3.5, 3.5, 0, 0], "texture": "#0"},
+        "down": {"uv": [3.5, 3.5, 0, 7], "texture": "#0"}
+      }
+    },
+    {
+      "name": "Poducha",
+      "from": [3, 2, 3],
+      "to": [13, 3, 13],
+      "rotation": {"angle": 0, "axis": "y", "origin": [7, 2, 8]},
+      "faces": {
+        "north": {"uv": [3, 15, 13, 16], "texture": "#wool"},
+        "east": {"uv": [3, 15, 13, 16], "texture": "#wool"},
+        "south": {"uv": [3, 15, 13, 16], "texture": "#wool"},
+        "west": {"uv": [3, 15, 13, 16], "texture": "#wool"},
+        "up": {"uv": [3, 3, 13, 13], "texture": "#wool"},
+        "down": {"uv": [3, 3, 13, 13], "texture": "#wool"}
+      }
+    },
+    {
+      "name": "Szyba",
+      "from": [2, 2, 2],
+      "to": [14, 14, 14],
+      "rotation": {"angle": 0, "axis": "y", "origin": [2, 2, 2]},
+      "faces": {
+        "north": {"uv": [3.5, 0, 6.5, 3], "texture": "#0"},
+        "east": {"uv": [3.5, 3, 6.5, 6], "texture": "#0"},
+        "south": {"uv": [3.5, 6, 6.5, 9], "texture": "#0"},
+        "west": {"uv": [6.5, 0, 9.5, 3], "texture": "#0"},
+        "up": {"uv": [9.5, 6, 6.5, 3], "texture": "#0"},
+        "down": {"uv": [9.5, 6, 6.5, 9], "texture": "#0"}
+      }
+    }
+  ]
+}

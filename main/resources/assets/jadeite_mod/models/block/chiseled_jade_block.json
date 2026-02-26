@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "jadeite_mod:block/jade_chiseled_block"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "jadeite_mod:jade_pearl"
+    }
+  },
+  "result": {
+    "item": "jadeite_mod:chiseled_jade_block"
+  }
+}

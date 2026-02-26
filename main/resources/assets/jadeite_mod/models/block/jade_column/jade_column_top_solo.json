@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "jadeite_mod:block/single_end_jade_column",
+    "side": "jadeite_mod:block/top_side_jade_column"
+  }
+}

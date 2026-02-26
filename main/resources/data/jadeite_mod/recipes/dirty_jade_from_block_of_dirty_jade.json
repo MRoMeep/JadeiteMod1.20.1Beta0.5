@@ -3,11 +3,11 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "jadeite_mod:jade_block"
+      "item": "jadeite_mod:block_of_jade"
     }
   ],
   "result": {
-    "item": "jadeite_mod:jade_pearl",
+    "item": "jadeite_mod:jade",
     "count": 9
   }
 }
